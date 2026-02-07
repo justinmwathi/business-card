@@ -1,0 +1,20 @@
+.red{
+    background: red;
+    display: block;
+    height: 100px;
+    margin-bottom: 100px;
+    width:300px;
+}
+.black{
+    background: black;
+    display: block;
+    height: 100px;
+    margin-bottom: 100px;
+    width: 300px;
+}
+.yellow{
+    background: yellow;
+    display: block;
+    height: 100px;
+    width:300px;
+}

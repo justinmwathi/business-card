@@ -1,0 +1,60 @@
+/*CSS*/
+/*
+display:block; stacks on top of one another
+display:inline; diplays in a line
+*/
+/*Centering with margins
+BLOCK only
+display:block
+must have a width
+margin left/right:auto
+INLINE only
+1.Using text-align
+2.Using flexbox
+
+*/
+.buttons-wrapper{
+    display: flex;
+    justify-content:center;
+    
+}
+.main{
+     margin-top: 100px;
+     
+}
+.googleimage{
+ width: 300px;
+ display: block;
+margin-left: auto;
+margin-right:auto ;
+
+}
+
+.input{
+    width: 400px;
+    display: block;
+    margin-top:20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    line-height: 24px;
+}
+.btn{
+  margin-left: 4px;
+  margin-right: 4px;
+  margin-top: 40px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 14px;
+  padding-right: 14px;
+  font-size: 14px;
+  background-color:  #dfe1e5;
+  border:1px solid #DFE1E5;
+  border-radius: 5px;
+  font-weight: bold;
+}
